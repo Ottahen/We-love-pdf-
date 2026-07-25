@@ -6,7 +6,7 @@
 
 ![App Preview](https://via.placeholder.com/300x600?text=Phone+UI+Mockup)  
 *Actual UI is a realistic phone‑style interface with bottom navigation, file lists, and live conversion status.*
-
+AI INTEGRATION
 ---
 
 ## ✨ Features
